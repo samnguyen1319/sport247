@@ -24,3 +24,108 @@
     height: 200px;
     object-fit: cover;
 }
+
+/* Dark mode dùng chung cho toàn website */
+body.dark-mode {
+    background-color: #121212 !important;
+    color: #e6e6e6;
+}
+
+body.dark-mode article,
+body.dark-mode .card,
+body.dark-mode .modal-content,
+body.dark-mode .list-group-item,
+body.dark-mode .bg-white,
+body.dark-mode .bg-light {
+    background-color: #1d2220 !important;
+    color: #e6e6e6;
+}
+
+body.dark-mode .news-card,
+body.dark-mode .card-footer,
+body.dark-mode .modal-header,
+body.dark-mode .list-group-item {
+    border-color: #39443e !important;
+}
+
+body.dark-mode .card-footer,
+body.dark-mode .modal-header {
+    background-color: #1d2220 !important;
+}
+
+body.dark-mode .text-dark,
+body.dark-mode .text-secondary,
+body.dark-mode .text-muted,
+body.dark-mode .breadcrumb-item,
+body.dark-mode .breadcrumb-item.active {
+    color: #c8d0cc !important;
+}
+
+body.dark-mode .border,
+body.dark-mode .border-top,
+body.dark-mode .border-bottom,
+body.dark-mode .border-start {
+    border-color: #39443e !important;
+}
+
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode .form-control {
+    background-color: #171b19 !important;
+    color: #f3f4f6 !important;
+    border-color: #4b5563 !important;
+}
+
+body.dark-mode .dropdown-menu,
+body.dark-mode .modal,
+body.dark-mode .table,
+body.dark-mode .article-content,
+body.dark-mode blockquote,
+body.dark-mode .breadcrumb,
+body.dark-mode .card-body,
+body.dark-mode .card-header,
+body.dark-mode .card-text,
+body.dark-mode .figure-caption,
+body.dark-mode #comment-list,
+body.dark-mode #comment-form-area {
+    background-color: #1d2220 !important;
+    color: #e6e6e6;
+}
+
+body.dark-mode .dropdown-menu a,
+body.dark-mode .breadcrumb a,
+body.dark-mode .figure-caption,
+body.dark-mode blockquote,
+body.dark-mode small {
+    color: #c8d0cc !important;
+}
+
+body.dark-mode .btn-outline-secondary,
+body.dark-mode .btn-outline-light {
+    color: #f3f4f6;
+    border-color: #6b7280;
+}
+
+html.dark-mode,
+html.dark-mode body {
+    background-color: #121212;
+}
+
+.theme-toggle {
+    width: 42px;
+    height: 42px;
+    margin-left: 8px;
+    border: 1px solid #6b7280;
+    border-radius: 50%;
+    background: transparent;
+    color: #facc15;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.theme-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    transform: rotate(12deg);
+}
